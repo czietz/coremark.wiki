@@ -1,0 +1,45 @@
+Collection of results:
+
+System | CoreMark score<br />(Iterations/s) | Source
+--- | ---: | ---
+Stock ST / MegaST / MegaSTE @ 8 MHz | 1.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+ST w/ 68010 CPU and Storm ST Alt-RAM | 2.07 | https://forum.atari-home.de/index.php/topic,15024.msg246458.html#msg246458
+MegaSTE @ 16 MHz, no cache | 2.12 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+ST w/ 16 MHz SpeedUp accelerator | 2.20 | https://www.atari-forum.com/viewtopic.php?p=411128#p411128
+STE w/ 32 MHz accelerator | 2.58 | https://www.facebook.com/groups/133161394213/permalink/10158459213714214/
+Falcon @ 8 MHz, 16 colors | 3.17 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
+MegaSTE @ 16 MHz, cache on | 3.62 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+ST w/ 68020 @ 16Mhz (PAK68/2) | 4.02 | https://forum.atari-home.de/index.php/topic,15024.msg241916.html#msg241916
+ST w/ 68020 accelerator @ 32 MHz | 4.80 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Falcon @ 16 MHz in Truecolor | 5.38 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
+Falcon @ 16 MHz in ST high | 6.49 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+TT, ran from ST-RAM | 8.70 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Falcon @ 32 MHz w/ BlowUp 1024x768x4p | 11.9 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+TT, ran from Storm TT Alt-RAM | 13.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+MiST in _STEroids_/68020 mode | 17.29 | https://forum.atari-home.de/index.php/topic,15024.msg244372.html#msg244372
+TT, accelerated to 48 MHz | 21.20 | https://forum.atari-home.de/index.php/topic,15024.msg253616.html#msg253616
+CT2A Falcon | 22.09 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Mega ST4 / PAK68/3 @ 50Mhz / FRAK/2 64MB Fastram | 22.46 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+ST w/ TF536 @ 50 MHz | 23.33 | https://forum.atari-home.de/index.php/topic,15024.msg253659.html#msg253659
+TT, accelerated to 60 MHz | 27.36 | https://forum.atari-home.de/index.php/topic,15024.msg253661.html#msg253661
+Milan 040 (25 MHz/48 MB RAM) | 33.13 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Milan 060 | 115.37 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Hades 060 @ 50 MHz | 121.8 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Falcon CT60 @ 85 MHz |  192.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+CT63 w/ CTPCI @ 105 MHz | 232.29 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Firebee, ran from Fast-RAM | 466.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html<br />Note: CoreMark recompiled for ColdFire CPU.
+
+***
+
+Here are some further results - out of competition because of different CPU (x86) and compiler:
+
+System | CoreMark score<br />(Iterations/s) | Notes
+--- | ---: | ---
+PC Speed card for ST, NEC V30 CPU @ 8 MHz | 0.86 | Using https://github.com/czietz/coremark/tree/master/dos-watcom
+AT Speed card for ST, 286 CPU @ 8 MHz | 1.01 | Using https://github.com/czietz/coremark/tree/master/dos-watcom
+AT Speed C16 card for ST, 286 CPU @ 16 MHz | 1.17 | Using https://github.com/czietz/coremark/tree/master/dos-watcom
+
+***
+
+Even more scores can be found in the [EEMBC's database](https://www.eembc.org/coremark/scores.php).
