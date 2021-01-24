@@ -1,0 +1,1 @@
+Results are listed here: https://github.com/czietz/coremark/wiki/Results
