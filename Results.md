@@ -26,6 +26,7 @@ Milan 040 (25 MHz/48 MB RAM) | 33.13 | https://forum.atari-home.de/index.php/top
 Milan 060 | 115.37 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Hades 060 @ 50 MHz | 121.8 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Falcon CT60 @ 85 MHz |  192.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Vampire V4SA @ 85 MHz (core January 2021) | 213.75 | https://www.atari-forum.com/viewtopic.php?p=412445#p412445
 Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 CT63 w/ CTPCI @ 105 MHz | 232.29 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Firebee, ran from Fast-RAM | 466.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html<br />Note: CoreMark recompiled for ColdFire CPU.
