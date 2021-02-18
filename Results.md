@@ -15,6 +15,7 @@ Falcon @ 16 MHz in Truecolor | 5.38 | https://forum.atari-home.de/index.php/topi
 Falcon @ 16 MHz in ST high | 6.49 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 TT, ran from ST-RAM | 8.70 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Falcon @ 32 MHz w/ BlowUp 1024x768x4p | 11.9 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+PAK68/3-020 @ 32 MHz | 13.03 | https://forum.atari-home.de/index.php/topic,15024.msg254545.html#msg254545
 TT, ran from Storm TT Alt-RAM | 13.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 MiST in _STEroids_/68020 mode | 17.29 | https://forum.atari-home.de/index.php/topic,15024.msg244372.html#msg244372
 TT, accelerated to 48 MHz | 21.20 | https://forum.atari-home.de/index.php/topic,15024.msg253616.html#msg253616
