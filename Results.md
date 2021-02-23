@@ -13,6 +13,7 @@ ST w/ 68020 @ 16Mhz (PAK68/2) | 4.02 | https://forum.atari-home.de/index.php/top
 ST w/ 68020 accelerator @ 32 MHz | 4.80 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Falcon @ 16 MHz in Truecolor | 5.38 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
 Falcon @ 16 MHz in ST high | 6.49 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+ST w/ 68020 accelerator & Alt-RAM, both @ 16 MHz | 6.82 | https://forum.atari-home.de/index.php/topic,15024.msg25466.html#msg254664
 TT, ran from ST-RAM | 8.70 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Falcon @ 32 MHz w/ BlowUp 1024x768x4p | 11.9 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 PAK68/3-020 @ 32 MHz | 13.03 | https://forum.atari-home.de/index.php/topic,15024.msg254545.html#msg254545
