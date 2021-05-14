@@ -8,10 +8,12 @@ MegaSTE @ 16 MHz, no cache | 2.12 | https://forum.atari-home.de/index.php/topic,
 ST w/ 16 MHz SpeedUp accelerator | 2.20 | https://www.atari-forum.com/viewtopic.php?p=411128#p411128
 STE w/ 32 MHz accelerator | 2.58 | https://www.facebook.com/groups/133161394213/permalink/10158459213714214/
 Falcon @ 8 MHz, 16 colors | 3.17 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
+HBS 240 accelerator | 3.62 | https://www.atari-forum.com/viewtopic.php?p=417199#p417199
 MegaSTE @ 16 MHz, cache on | 3.62 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 ST w/ 68020 @ 16Mhz (PAK68/2) | 4.02 | https://forum.atari-home.de/index.php/topic,15024.msg241916.html#msg241916
 ST w/ 68020 accelerator @ 32 MHz | 4.80 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Falcon @ 16 MHz in Truecolor | 5.38 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
+HBS640T28 accelerator | 5.59 | https://www.atari-forum.com/viewtopic.php?p=417199#p417199
 Falcon @ 16 MHz in ST high | 6.49 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 ST w/ 68020 accelerator & Alt-RAM, both @ 16 MHz | 6.82 | https://forum.atari-home.de/index.php/topic,15024.msg25466.html#msg254664
 WF68K30 (FPGA implementation of 68030 with 4K I cache and 4K D cache) on Suska board @ 16 MHz | 7.09 | https://forum.atari-home.de/index.php/topic,15024.msg254675.html#msg254675
