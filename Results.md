@@ -18,10 +18,13 @@ Falcon @ 16 MHz in ST high | 6.49 | https://forum.atari-home.de/index.php/topic,
 ST w/ 68020 accelerator & Alt-RAM, both @ 16 MHz | 6.82 | https://forum.atari-home.de/index.php/topic,15024.msg25466.html#msg254664
 WF68K30 (FPGA implementation of 68030 with 4K I cache and 4K D cache) on Suska board @ 16 MHz | 7.09 | https://forum.atari-home.de/index.php/topic,15024.msg254675.html#msg254675
 TT, ran from ST-RAM | 8.70 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Hypercache 030 @ 25 MHz (accelerator additional L2 cache) | 9.58 | https://www.atari-forum.com/viewtopic.php?p=417231#p417231
+STacy w/ PAK68/3-030 @ 40 MHz | 10.66 | https://www.atari-forum.com/viewtopic.php?p=417295#p417295
+Hypercache 030 @ 32 MHz (accelerator additional L2 cache) | 11.26 | https://www.atari-forum.com/viewtopic.php?p=417231#p417231
 Falcon @ 32 MHz w/ BlowUp 1024x768x4p | 11.9 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-PAK68/3-020 @ 32 MHz | 13.03 | https://forum.atari-home.de/index.php/topic,15024.msg254545.html#msg254545
-TT, ran from Storm TT Alt-RAM | 13.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-PAK68/3-020 @ 40 MHz | 16.33 | https://forum.atari-home.de/index.php/topic,15024.msg254586.html#msg254586
+PAK68/3-020 @ 32 MHz with Fast-RAM | 13.03 | https://forum.atari-home.de/index.php/topic,15024.msg254545.html#msg254545
+TT, ran from Storm TT Fast-RAM | 13.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+PAK68/3-020 @ 40 MHz with Fast-RAM | 16.33 | https://forum.atari-home.de/index.php/topic,15024.msg254586.html#msg254586
 MiST in _STEroids_/68020 mode | 17.29 | https://forum.atari-home.de/index.php/topic,15024.msg244372.html#msg244372
 TT, accelerated to 48 MHz | 21.20 | https://forum.atari-home.de/index.php/topic,15024.msg253616.html#msg253616
 CT2A Falcon | 22.09 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
