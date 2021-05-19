@@ -26,9 +26,9 @@ PAK68/3-020 @ 32 MHz with Fast-RAM | 13.03 | https://forum.atari-home.de/index.p
 TT, ran from Storm TT Fast-RAM | 13.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 PAK68/3-020 @ 40 MHz with Fast-RAM | 16.33 | https://forum.atari-home.de/index.php/topic,15024.msg254586.html#msg254586
 MiST in _STEroids_/68020 mode | 17.29 | https://forum.atari-home.de/index.php/topic,15024.msg244372.html#msg244372
-TT, accelerated to 48 MHz | 21.20 | https://forum.atari-home.de/index.php/topic,15024.msg253616.html#msg253616
 CT2A Falcon | 22.09 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Mega ST4 / PAK68/3 @ 50Mhz / FRAK/2 64MB Fastram | 22.46 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+TT, accelerated to 48 MHz | 23.12 | https://forum.atari-home.de/index.php/topic,15024.msg256338.html#msg256338
 ST w/ TF536 @ 50 MHz | 23.33 | https://forum.atari-home.de/index.php/topic,15024.msg253659.html#msg253659
 TT, accelerated to 60 MHz | 27.36 | https://forum.atari-home.de/index.php/topic,15024.msg253661.html#msg253661
 Milan 040 (25 MHz/48 MB RAM) | 33.13 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
