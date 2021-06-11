@@ -1,4 +1,4 @@
-Collection of results:
+Collection of results. These were obtained with the [Atari port of CoreMark](https://github.com/czietz/coremark/releases/tag/atari_port), unless noted otherwise.
 
 System | CoreMark score<br />(Iterations/s) | Source
 --- | ---: | ---
