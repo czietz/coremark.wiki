@@ -34,8 +34,8 @@ TT, accelerated to 60 MHz | 27.36 | https://forum.atari-home.de/index.php/topic,
 Milan 040 (25 MHz/48 MB RAM) | 33.13 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Amiga 500 + PiStorm (030 emulation), running under EmuTOS | 37.14 | https://sourceforge.net/p/emutos/mailman/message/37300448/
 Milan 060 | 115.37 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Milan 060 | 134.45 | https://sourceforge.net/p/emutos/mailman/message/37300448/
 Hades 060 @ 50 MHz | 121.8 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
+Milan 060 | 134.45 | https://sourceforge.net/p/emutos/mailman/message/37300448/
 Falcon CT60 @ 85 MHz |  192.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
 Vampire V4SA @ 85 MHz (core January 2021) | 213.75 | https://www.atari-forum.com/viewtopic.php?p=412445#p412445
 Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
