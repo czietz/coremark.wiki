@@ -2,46 +2,46 @@ Collection of results. These were obtained with the [Atari port of CoreMark](htt
 
 System | CoreMark score<br />(Iterations/s) | Source
 --- | ---: | ---
-Stock ST / MegaST / MegaSTE @ 8 MHz | 1.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-ST w/ 68010 CPU and Storm ST Alt-RAM | 2.07 | https://forum.atari-home.de/index.php/topic,15024.msg246458.html#msg246458
-MegaSTE @ 16 MHz, no cache | 2.12 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-ST w/ 16 MHz SpeedUp accelerator | 2.20 | https://www.atari-forum.com/viewtopic.php?p=411128#p411128
-STE w/ 32 MHz accelerator | 2.58 | https://www.facebook.com/groups/133161394213/permalink/10158459213714214/
-Falcon @ 8 MHz, 16 colors | 3.17 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
-HBS 240 accelerator | 3.62 | https://www.atari-forum.com/viewtopic.php?p=417199#p417199
-MegaSTE @ 16 MHz, cache on | 3.62 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-ST w/ 68020 @ 16Mhz (PAK68/2) | 4.02 | https://forum.atari-home.de/index.php/topic,15024.msg241916.html#msg241916
-ST w/ 68020 accelerator @ 32 MHz | 4.80 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Falcon @ 16 MHz in Truecolor | 5.38 | https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658
-HBS640T28 accelerator | 5.59 | https://www.atari-forum.com/viewtopic.php?p=417199#p417199
-Falcon @ 16 MHz in ST high | 6.49 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-ST w/ 68020 accelerator & Alt-RAM, both @ 16 MHz | 6.82 | https://forum.atari-home.de/index.php/topic,15024.msg25466.html#msg254664
-WF68K30 (FPGA implementation of 68030 with 4K I cache and 4K D cache) on Suska board @ 16 MHz | 7.09 | https://forum.atari-home.de/index.php/topic,15024.msg254675.html#msg254675
-TT, ran from ST-RAM | 8.70 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Hypercache 030 @ 25 MHz (accelerator additional L2 cache) | 9.58 | https://www.atari-forum.com/viewtopic.php?p=417231#p417231
-STacy w/ PAK68/3-030 @ 40 MHz | 10.66 | https://www.atari-forum.com/viewtopic.php?p=417295#p417295
-Hypercache 030 @ 32 MHz (accelerator additional L2 cache) | 11.26 | https://www.atari-forum.com/viewtopic.php?p=417231#p417231
-Falcon @ 32 MHz w/ BlowUp 1024x768x4p | 11.9 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-PAK68/3-020 @ 32 MHz with Fast-RAM | 13.03 | https://forum.atari-home.de/index.php/topic,15024.msg254545.html#msg254545
-TT, ran from Storm TT Fast-RAM | 13.92 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-PAK68/3-020 @ 40 MHz with Fast-RAM | 16.33 | https://forum.atari-home.de/index.php/topic,15024.msg254586.html#msg254586
-MiST in _STEroids_/68020 mode | 17.29 | https://forum.atari-home.de/index.php/topic,15024.msg244372.html#msg244372
-CT2A Falcon | 22.09 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Mega ST4 / PAK68/3 @ 50Mhz / FRAK/2 64MB Fastram | 22.46 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-TT, accelerated to 48 MHz | 23.12 | https://forum.atari-home.de/index.php/topic,15024.msg256338.html#msg256338
-ST w/ TF536 @ 50 MHz | 23.33 | https://forum.atari-home.de/index.php/topic,15024.msg253659.html#msg253659
-TT, accelerated to 60 MHz | 27.36 | https://forum.atari-home.de/index.php/topic,15024.msg253661.html#msg253661
-Milan 040 (25 MHz/48 MB RAM) | 33.13 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Amiga 500 + PiStorm (030 emulation), running under EmuTOS | 37.14 | https://sourceforge.net/p/emutos/mailman/message/37300448/
-Milan 060 | 115.37 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Hades 060 @ 50 MHz | 121.8 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Milan 060 | 134.45 | https://sourceforge.net/p/emutos/mailman/message/37300448/
-Falcon CT60 @ 85 MHz |  192.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Vampire V4SA @ 85 MHz (core January 2021) | 213.75 | https://www.atari-forum.com/viewtopic.php?p=412445#p412445
-Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Falcon CT60e @ 95 MHz | 219.46 | https://sourceforge.net/p/emutos/mailman/message/37300448/
-CT63 w/ CTPCI @ 105 MHz | 232.29 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html
-Firebee, ran from Fast-RAM | 466.74 | https://forum.atari-home.de/index.php/topic,15024.msg237339.html<br />Note: CoreMark recompiled for ColdFire CPU, i.e., not using the provided binary.
+Stock ST / MegaST / MegaSTE @ 8 MHz | 1.92 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+ST w/ 68010 CPU and Storm ST Alt-RAM | 2.07 | [link](https://forum.atari-home.de/index.php/topic,15024.msg246458.html#msg246458)
+MegaSTE @ 16 MHz, no cache | 2.12 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+ST w/ 16 MHz SpeedUp accelerator | 2.20 | [link](https://www.atari-forum.com/viewtopic.php?p=411128#p411128)
+STE w/ 32 MHz accelerator | 2.58 | [link](https://www.facebook.com/groups/133161394213/permalink/10158459213714214/)
+Falcon @ 8 MHz, 16 colors | 3.17 | [link](https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658)
+HBS 240 accelerator | 3.62 | [link](https://www.atari-forum.com/viewtopic.php?p=417199#p417199)
+MegaSTE @ 16 MHz, cache on | 3.62 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+ST w/ 68020 @ 16Mhz (PAK68/2) | 4.02 | [link](https://forum.atari-home.de/index.php/topic,15024.msg241916.html#msg241916)
+ST w/ 68020 accelerator @ 32 MHz | 4.80 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Falcon @ 16 MHz in Truecolor | 5.38 | [link](https://forum.atari-home.de/index.php/topic,15024.msg253658.html#msg253658)
+HBS640T28 accelerator | 5.59 | [link](https://www.atari-forum.com/viewtopic.php?p=417199#p417199)
+Falcon @ 16 MHz in ST high | 6.49 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+ST w/ 68020 accelerator & Alt-RAM, both @ 16 MHz | 6.82 | [link](https://forum.atari-home.de/index.php/topic,15024.msg25466.html#msg254664)
+WF68K30 (FPGA implementation of 68030 with 4K I cache and 4K D cache) on Suska board @ 16 MHz | 7.09 | [link](https://forum.atari-home.de/index.php/topic,15024.msg254675.html#msg254675)
+TT, ran from ST-RAM | 8.70 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Hypercache 030 @ 25 MHz (accelerator additional L2 cache) | 9.58 | [link](https://www.atari-forum.com/viewtopic.php?p=417231#p417231)
+STacy w/ PAK68/3-030 @ 40 MHz | 10.66 | [link](https://www.atari-forum.com/viewtopic.php?p=417295#p417295)
+Hypercache 030 @ 32 MHz (accelerator additional L2 cache) | 11.26 | [link](https://www.atari-forum.com/viewtopic.php?p=417231#p417231)
+Falcon @ 32 MHz w/ BlowUp 1024x768x4p | 11.9 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+PAK68/3-020 @ 32 MHz with Fast-RAM | 13.03 | [link](https://forum.atari-home.de/index.php/topic,15024.msg254545.html#msg254545)
+TT, ran from Storm TT Fast-RAM | 13.92 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+PAK68/3-020 @ 40 MHz with Fast-RAM | 16.33 | [link](https://forum.atari-home.de/index.php/topic,15024.msg254586.html#msg254586)
+MiST in _STEroids_/68020 mode | 17.29 | [link](https://forum.atari-home.de/index.php/topic,15024.msg244372.html#msg244372)
+CT2A Falcon | 22.09 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Mega ST4 / PAK68/3 @ 50Mhz / FRAK/2 64MB Fastram | 22.46 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+TT, accelerated to 48 MHz | 23.12 | [link](https://forum.atari-home.de/index.php/topic,15024.msg256338.html#msg256338)
+ST w/ TF536 @ 50 MHz | 23.33 | [link](https://forum.atari-home.de/index.php/topic,15024.msg253659.html#msg253659)
+TT, accelerated to 60 MHz | 27.36 | [link](https://forum.atari-home.de/index.php/topic,15024.msg253661.html#msg253661)
+Milan 040 (25 MHz/48 MB RAM) | 33.13 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Amiga 500 + PiStorm (030 emulation), running under EmuTOS | 37.14 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
+Milan 060 | 115.37 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Hades 060 @ 50 MHz | 121.8 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Milan 060 | 134.45 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
+Falcon CT60 @ 85 MHz |  192.74 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Vampire V4SA @ 85 MHz (core January 2021) | 213.75 | [link](https://www.atari-forum.com/viewtopic.php?p=412445#p412445)
+Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Falcon CT60e @ 95 MHz | 219.46 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
+CT63 w/ CTPCI @ 105 MHz | 232.29 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Firebee, ran from Fast-RAM<br />Note: CoreMark recompiled for ColdFire CPU, i.e., not using the provided binary.) | 466.74 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 
 ***
 
