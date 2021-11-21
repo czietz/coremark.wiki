@@ -2,7 +2,8 @@ Collection of results. These were obtained with the [Atari port of CoreMark](htt
 
 System | CoreMark score<br />(Iterations/s) | Source
 --- | ---: | ---
-Stock ST / MegaST / MegaSTE @ 8 MHz | 1.92 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+68k-MBC, 68008 @ 8 MHz | 1.40 | [link](https://sourceforge.net/p/emutos/mailman/message/37388405/)
+**Stock ST / MegaST / MegaSTE @ 8 MHz** | **1.92** | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 ST w/ 68010 CPU and Storm ST Alt-RAM | 2.07 | [link](https://forum.atari-home.de/index.php/topic,15024.msg246458.html#msg246458)
 MegaSTE @ 16 MHz, no cache | 2.12 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 MegaST w/ 16 MHz Hypercache accelerator (cache off) | 2.12 | [link](https://forum.atari-home.de/index.php/topic,15024.msg257262.html#msg257262)
