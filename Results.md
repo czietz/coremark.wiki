@@ -36,6 +36,7 @@ Mega ST4 / PAK68/3 @ 50Mhz / FRAK/2 64MB Fastram | 22.46 | [link](https://forum.
 TT, accelerated to 48 MHz | 23.12 | [link](https://forum.atari-home.de/index.php/topic,15024.msg256338.html#msg256338)
 ST w/ TF536 @ 50 MHz | 23.33 | [link](https://forum.atari-home.de/index.php/topic,15024.msg253659.html#msg253659)
 TT, accelerated to 60 MHz | 27.36 | [link](https://forum.atari-home.de/index.php/topic,15024.msg253661.html#msg253661)
+Apple Macintosh Color Classic 040 @ 33MHz, running MagiCMac 6.2 | 31.13 | [link](https://www.atari-forum.com/viewtopic.php?p=427752#p427752)
 Milan 040 (25 MHz/48 MB RAM) | 33.13 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 Amiga 500 + PiStorm (030 emulation), running under EmuTOS | 37.14 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
 Milan 060 | 115.37 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
