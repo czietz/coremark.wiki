@@ -52,6 +52,7 @@ Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | [link](https://forum.atari-home.de/inde
 Falcon CT60e @ 95 MHz | 219.46 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
 V4SA+ core 9954 @ 92 MHz (EmuTOS r113) | 219.94 | [link](https://www.atari-forum.com/viewtopic.php?p=461590#p461590)
 CT63 w/ CTPCI @ 105 MHz | 232.29 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+V4SA+ core x14 @ 100 MHz (EmuTOS r113) | 236.87 |
 Firebee, ran from Fast-RAM<br />Note: CoreMark recompiled for ColdFire CPU, i.e., not using the provided binary.) | 466.74 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 
 ***
