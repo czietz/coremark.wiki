@@ -47,6 +47,7 @@ Milan 060 | 115.37 | [link](https://forum.atari-home.de/index.php/topic,15024.ms
 Hades 060 @ 50 MHz | 121.8 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 Milan 060 | 134.45 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
 Falcon CT60 @ 85 MHz |  192.74 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
+Raven 68060 @ 100 MHz | 209.13 | [link](https://forum.atari-home.de/index.php/topic,18326.msg274933.html#msg274933)
 Vampire V4SA @ 85 MHz (core January 2021) | 213.75 | [link](https://www.atari-forum.com/viewtopic.php?p=412445#p412445)
 Falcon CT63 w/ CTPCI @ 95 MHz | 214.90 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 Falcon CT60e @ 95 MHz | 219.46 | [link](https://sourceforge.net/p/emutos/mailman/message/37300448/)
