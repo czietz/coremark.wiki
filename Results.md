@@ -24,6 +24,7 @@ MegaSTE w/ HBS640 accelerator @ 32 MHz | 6.23 | [link](https://forum.atari-home.
 Falcon @ 16 MHz in ST high | 6.49 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 ST w/ 68020 accelerator & Alt-RAM, both @ 16 MHz | 6.82 | [link](https://forum.atari-home.de/index.php/topic,15024.msg25466.html#msg254664)
 WF68K30 (FPGA implementation of 68030 with 4K I cache and 4K D cache) on Suska board @ 16 MHz | 7.09 | [link](https://forum.atari-home.de/index.php/topic,15024.msg254675.html#msg254675)
+TT, 68030 running at 16 MHz | 7.80 | [link](https://forum.atari-home.de/index.php/topic,18603.msg277265.html#msg277265)
 TT, ran from ST-RAM | 8.70 | [link](https://forum.atari-home.de/index.php/topic,15024.msg237339.html)
 Hypercache 030 @ 25 MHz (accelerator additional L2 cache) | 9.58 | [link](https://www.atari-forum.com/viewtopic.php?p=417231#p417231)
 STacy w/ PAK68/3-030 @ 40 MHz | 10.66 | [link](https://www.atari-forum.com/viewtopic.php?p=417295#p417295)
